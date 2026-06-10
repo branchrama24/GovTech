@@ -1,1 +1,100 @@
 @import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef1f5;
+  color: #1f2937;
+}
+
+/* Card tipo sistema interno */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+/* Títulos sobrios */
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+/* Items tipo tabla */
+.item {
+  border: 1px solid #d1d5db;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  background: #fafafa;
+}
+
+.item:hover {
+  background: #f3f4f6;
+}
+
+/* Inputs más corporativos */
+.input {
+  padding: 6px 8px;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Botones estilo ERP */
+.btn-primary {
+  background: #2563eb;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  border: 1px solid #1e40af;
+}
+
+.btn-success {
+  background: #16a34a;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  border: 1px solid #166534;
+}
+
+.btn-danger {
+  background: #dc2626;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  border: 1px solid #991b1b;
+}
+
+/* Badges más sobrios */
+.badge {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  border: 1px solid;
+  font-weight: 500;
+}
+
+.badge-green {
+  background: #ecfdf5;
+  color: #166534;
+  border-color: #bbf7d0;
+}
+
+.badge-red {
+  background: #fef2f2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+.badge-yellow {
+  background: #fffbeb;
+  color: #92400e;
+  border-color: #fde68a;
+}
